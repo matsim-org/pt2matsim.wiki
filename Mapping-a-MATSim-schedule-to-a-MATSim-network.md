@@ -14,7 +14,12 @@ with a config file as input argument.
 
 [Overview of the mapping algorithm](https://github.com/matsim-org/pt2matsim/wiki/Mapping-algorithm)
 
-[Explanation of the config parameters](https://github.com/matsim-org/pt2matsim/wiki/Mapping-algorithm#implementation-and-parameters)
+[Explanation of the config parameters](https://github.com/matsim-org/pt2matsim/wiki/PTMapper-algorithm-and-config-parameters#config-parameters-and-implementation)
+
+### Coordinate Systems
+If your mapped schedule/network has an unexpectedly high number of artificial links or the public transit network is not in the same area as the road network, make sure that the coordinate system you used is correct. You have to use a projected coordinate system in which one unit in X/Y coordinate is 1 meter. In addition, make sure the network and the unmapped schedule use the same coordinate system.
+
+OSM and GTFS use WGS84 which is a geographic coordinate system with latitude and longitute and thus not suitable for mapping and all subsequent MATSim processes. It's best to look up the EPSG code of a coordinate system that covers your area of interest and use it as a parameter for the network and schedule conversion.
 
 ### Check Mapped Schedule Plausibility
 While the TransitScheduleValidator is a good first indicator of the quality of a schedule, it does not check how plausible a transit route is. Possible implausibilities are for example if a route has loops, if sudden direction changes happen between links (u-turns) or if the travel times given by the schedule are cannot be met. If the travel time between two stops is higher than the scheduled time this points to either a too long (i.e. wrong) route or too low freespeed values on the network.
