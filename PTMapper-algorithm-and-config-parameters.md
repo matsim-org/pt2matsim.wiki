@@ -38,7 +38,7 @@ lines use a stop at an intersection there might be one to four actual stop locat
 
 ***
 
-## Implementation and parameters
+## Config parameters and implementation
 
 ### Link candidates
 First, a set of link candidates is created for each stop facility and schedule transport mode. For nodes around the
