@@ -40,6 +40,8 @@ lines use a stop at an intersection there might be one to four actual stop locat
 
 ## Config parameters and implementation
 
+The following sections explain how the algorithm is implemented and what _parameters_ are used in the PTMapper config file.
+
 ### Link candidates
 First, a set of link candidates is created for each stop facility and schedule transport mode. For nodes around the
 stop coordinate, the in- and outlinks are fetched and sorted in ascending order by their distance from the stop facility.
