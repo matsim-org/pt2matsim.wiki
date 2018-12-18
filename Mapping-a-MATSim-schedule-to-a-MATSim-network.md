@@ -12,7 +12,7 @@ The Public Transit Mapper is run via
 
 with a config file as input argument.
 
-[Overview of the mapping algorithm](https://github.com/matsim-org/pt2matsim/wiki/Mapping-algorithm)
+[Overview of the mapping algorithm](https://github.com/matsim-org/pt2matsim/wiki/PTMapper-algorithm-and-config-parameters)
 
 [Explanation of the config parameters](https://github.com/matsim-org/pt2matsim/wiki/PTMapper-algorithm-and-config-parameters#config-parameters-and-implementation)
 
