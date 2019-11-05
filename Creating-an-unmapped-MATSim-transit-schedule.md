@@ -8,6 +8,7 @@ For each trip, a service id defines on which days the trip is carried out. MATSi
 - Use the day on which most services run.
 - Use the day on which most trips are carried out.
 
+### Run Gtfs2TransitSchedule
 The converter can be run by calling the main() method of
 
     org.matsim.pt2matsim.run.Gtfs2TransitSchedule
@@ -33,6 +34,7 @@ Stop facilities are created from the stops defined in the file BFKOORD_GEO (uses
 
 Converts all files in _hafasFolder_ and writes the output schedule and vehicle file. Stop Facility coordinates are transformed to _outputCoordinateSystem_.
 
+### Run Hafas2TransitSchedule
 The converter can be run by calling the main() method of
 
     org.matsim.pt2matsim.run.Hafas2TransitSchedule
@@ -43,12 +45,15 @@ with the following arguments:
     [1] outputCoordinateSystem. Use "WGS84" for no transformation. EPSG:* codes are supported.
     [2] outputScheduleFile
     [3] outputVehicleFile
+    [4] (optional) chosenDate for which to build schedule, format dd.MM.yyyy
 
 ## From OSM
 
 OSM offers tags to specify spatial public transit data on stop locations and transit routes. The converter provided as part of the package creates an unmapped transit schedule from OSM data. It creates stop facilities from OSM nodes withthe tag _public\_transport=stop\_position_. Relations with the tag _route=*_ are converted to transit routes. These transit routes contain only stop sequences. Link sequences are not converted even if they are available. The transport mode is set based on the respective _route=*_ tag value of the relation.
 
 The quality of the generated transit schedule for a region depends largely on the accuracy of the data in OSM. Often route data is either inconsistent or not even available. The lack of naming conventions further complicates using the data.  In addition, OSM does not offer any tags to store temporal information. Thus, departure times and stop offsets have to be gathered from other sources.
+
+### Run Osm2TransitSchedule
 The converter can be run via
 
     org.matsim.pt2matsim.run.Osm2TransitSchedule
