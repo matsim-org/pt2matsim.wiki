@@ -1,4 +1,3 @@
-## Public Transit Mapper
 ### Run
 The Public Transit Mapper is run via
 
