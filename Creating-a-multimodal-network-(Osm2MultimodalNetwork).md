@@ -10,7 +10,7 @@ The converter can be run via
 with the config file path as argument.
 
 ### Config
-A default config file can be created by running
+A [default config file](https://github.com/matsim-org/pt2matsim/blob/master/doc/defaultOsmConfig.xml) can be created by running
 
     org.matsim.pt2matsim.run.CreateDefaultOsmConfig defaultConfigFile.xml
 
