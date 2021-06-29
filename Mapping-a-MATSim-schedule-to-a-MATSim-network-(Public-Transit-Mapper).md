@@ -6,7 +6,7 @@ The Public Transit Mapper is run via
 with a config file as input argument.
 
 ### Config
-To map a transit schedule to a MATSim network, a config file for all input parameters is necessary. A default config file can be created via
+To map a transit schedule to a MATSim network, a config file for all input parameters is necessary. A [default config file](https://github.com/matsim-org/pt2matsim/blob/master/doc/defaultPTMapperConfig.xml) can be created via
     
     org.matsim.pt2matsim.run.CreateDefaultPTMapperConfig
     
